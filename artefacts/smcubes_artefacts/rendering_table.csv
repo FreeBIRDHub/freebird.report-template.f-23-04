@@ -1,0 +1,2 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_23.04,Loans and advances: Additional information on accumulated impairments and accumulated negative changes in fair value due to credit risk,F_23.04,Loans and advances: Additional information on accumulated impairments and accumulated negative changes in fair value due to credit risk,False,False,False,2026-03-01,9999-12-31

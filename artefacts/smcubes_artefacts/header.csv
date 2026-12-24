@@ -1,0 +1,38 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_23.04_X0010,F_23.04,X,0010,"Accumulated impairment, accumulated negative changes in fair value due to credit risk",2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0020,F_23.04,X,0020,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0030,F_23.04,X,0030,Performing,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0040,F_23.04,X,0040,of which: Past due > 30 days <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0050,F_23.04,X,0050,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0060,F_23.04,X,0060,Non Performing,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0070,F_23.04,X,0070,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0080,F_23.04,X,0080,Unlikely to pay that are not past due or past due <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0090,F_23.04,X,0090,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0100,F_23.04,X,0100,Past due > 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0110,F_23.04,X,0110,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0120,F_23.04,X,0120,Past due > 90 days <= 180 days,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0130,F_23.04,X,0130,Past due > 180 days <= 1 year,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0140,F_23.04,X,0140,Past due > 1 years <= 2 years,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0150,F_23.04,X,0150,Past due > 2 years <= 5 years,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0160,F_23.04,X,0160,Past due > 5 years <= 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_X0170,F_23.04,X,0170,Past due > 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0010,F_23.04,Y,0010,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0020,F_23.04,Y,0020,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0030,F_23.04,Y,0030,of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0040,F_23.04,Y,0040,of which: Non-financial corporations - SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0050,F_23.04,Y,0050,of which: Commercial Real Estate (CRE) loans to SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0060,F_23.04,Y,0060,of which: Non-financial corporations - other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0070,F_23.04,Y,0070,of which: Commercial Real Estate (CRE) loans to NFCs other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0080,F_23.04,Y,0080,Loans and advances at cost or at amortised cost,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0090,F_23.04,Y,0090,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0100,F_23.04,Y,0100,of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0110,F_23.04,Y,0110,of which: Non-financial corporations - SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0120,F_23.04,Y,0120,of which: Commercial Real Estate (CRE) loans to SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0130,F_23.04,Y,0130,of which: Non-financial corporations - other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0140,F_23.04,Y,0140,of which: Commercial Real Estate (CRE) loans to NFCs other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0150,F_23.04,Y,0150,Unsecured loans and advances without guarantees,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0160,F_23.04,Y,0160,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0170,F_23.04,Y,0170,of which: Non-financial corporations - SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0180,F_23.04,Y,0180,of which: Commercial Real Estate (CRE) loans to SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0190,F_23.04,Y,0190,of which: Non-financial corporations - other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.04_Y0200,F_23.04,Y,0200,of which: Commercial Real Estate (CRE) loans to NFCs other than SMEs,2026-03-01,9999-12-31
